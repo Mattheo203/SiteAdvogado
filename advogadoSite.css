@@ -1,0 +1,1105 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    color: #222222;
+
+    background-color: #f7f7f5;
+
+    line-height: 1.6;
+
+}
+
+
+header {
+
+    background-color: #101d35;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 22px 70px;
+
+}
+
+
+.logoNome {
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+.Logo {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 55px;
+
+    height: 55px;
+
+    margin-right: 15px;
+
+    border: 1px solid #c9a227;
+
+}
+
+
+.simbolo {
+
+    font-size: 32px;
+
+    color: #c9a227;
+
+}
+
+
+.Nome h2 {
+
+    font-size: 23px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.Nome p {
+
+    color: #c9a227;
+
+    font-size: 13px;
+
+    margin-top: 2px;
+
+}
+
+
+nav {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+
+}
+
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+
+}
+
+
+nav a:hover {
+
+    color: #c9a227;
+
+}
+
+
+
+.principal {
+
+    background-color: #101d35;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 100px 120px;
+
+    min-height: 600px;
+
+}
+
+
+.textoPrincipal {
+
+    width: 600px;
+
+}
+
+
+.pequenoTitulo {
+
+    color: #c9a227;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.textoPrincipal h1 {
+
+    font-size: 52px;
+
+    line-height: 1.15;
+
+    margin-bottom: 25px;
+
+}
+
+
+.textoHero {
+
+    color: #d9dce2;
+
+    font-size: 18px;
+
+    max-width: 550px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.botoes {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+.botao {
+
+    background-color: #c9a227;
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 14px 25px;
+
+    border-radius: 3px;
+
+    font-weight: bold;
+
+}
+
+
+.botao:hover {
+
+    background-color: #b18d20;
+
+}
+
+
+.botaoSecundario {
+
+    color: white;
+
+    text-decoration: none;
+
+    padding: 13px 20px;
+
+    border: 1px solid #777f8f;
+
+    border-radius: 3px;
+
+}
+
+
+.botaoSecundario:hover {
+
+    border-color: #c9a227;
+
+    color: #c9a227;
+
+}
+
+
+.imagemPrincipal {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+.circulo {
+
+    width: 300px;
+
+    height: 300px;
+
+    border: 1px solid #c9a227;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.balanca {
+
+    color: #c9a227;
+
+    font-size: 130px;
+
+}
+
+
+.tituloSecao {
+
+    max-width: 700px;
+
+}
+
+
+.tituloSecao p {
+
+    color: #c9a227;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 10px;
+
+}
+
+
+.tituloSecao h2 {
+
+    color: #101d35;
+
+    font-size: 36px;
+
+    line-height: 1.2;
+
+}
+
+
+.centro {
+
+    text-align: center;
+
+    margin: 0 auto 50px auto;
+
+}
+
+
+.sobre {
+
+    background-color: white;
+
+    padding: 90px 120px;
+
+}
+
+
+.sobreConteudo {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 70px;
+
+}
+
+
+.sobreTexto {
+
+    width: 55%;
+
+}
+
+
+.sobreTexto p {
+
+    font-size: 17px;
+
+    color: #555555;
+
+    margin-bottom: 18px;
+
+}
+
+
+.numeros {
+
+    display: flex;
+
+    gap: 40px;
+
+}
+
+
+.numero {
+
+    border-left: 2px solid #c9a227;
+
+    padding-left: 20px;
+
+}
+
+
+.numero h3 {
+
+    color: #101d35;
+
+    font-size: 34px;
+
+}
+
+
+.numero p {
+
+    color: #666666;
+
+    font-size: 14px;
+
+}
+
+
+.servicos {
+
+    padding: 90px 100px;
+
+    background-color: #f7f7f5;
+
+}
+
+
+.cards {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    gap: 25px;
+
+}
+
+
+.card {
+
+    background-color: white;
+
+    width: 32%;
+
+    padding: 35px;
+
+    border: 1px solid #e0e0e0;
+
+    transition: 0.3s;
+
+}
+
+
+.card:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #c9a227;
+
+}
+
+
+.icone {
+
+    color: #c9a227;
+
+    font-size: 35px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.card h3 {
+
+    color: #101d35;
+
+    font-size: 21px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.card p {
+
+    color: #666666;
+
+    font-size: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.card a {
+
+    color: #101d35;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+
+.card a:hover {
+
+    color: #c9a227;
+
+}
+
+
+.diferenciais {
+
+    background-color: #101d35;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 80px;
+
+    padding: 90px 120px;
+
+}
+
+
+.diferenciaisTexto {
+
+    width: 45%;
+
+}
+
+
+.diferenciaisTexto h2 {
+
+    font-size: 36px;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+
+}
+
+
+.diferenciaisTexto > p:last-child {
+
+    color: #cdd1d9;
+
+}
+
+
+.listaDiferenciais {
+
+    width: 45%;
+
+}
+
+
+.diferencial {
+
+    display: flex;
+
+    gap: 20px;
+
+    padding-bottom: 25px;
+
+    margin-bottom: 25px;
+
+    border-bottom: 1px solid #39445a;
+
+}
+
+
+.diferencial span {
+
+    color: #c9a227;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+}
+
+
+.diferencial h3 {
+
+    margin-bottom: 5px;
+
+}
+
+
+.diferencial p {
+
+    color: #cdd1d9;
+
+    font-size: 14px;
+
+}
+
+
+.equipe {
+
+    background-color: white;
+
+    padding: 90px 100px;
+
+}
+
+
+.advogados {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+}
+
+
+.advogado {
+
+    width: 30%;
+
+    text-align: center;
+
+}
+
+
+.fotoAdvogado {
+
+    width: 150px;
+
+    height: 150px;
+
+    margin: 0 auto 20px auto;
+
+    border-radius: 50%;
+
+    background-color: #101d35;
+
+    color: #c9a227;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 35px;
+
+    font-weight: bold;
+
+    border: 4px solid #c9a227;
+
+}
+
+
+.advogado h3 {
+
+    color: #101d35;
+
+    font-size: 20px;
+
+}
+
+
+.advogado p {
+
+    color: #777777;
+
+    font-size: 14px;
+
+}
+
+
+.contato {
+
+    background-color: #f7f7f5;
+
+    padding: 90px 120px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 70px;
+
+}
+
+
+.contatoTexto {
+
+    width: 40%;
+
+}
+
+
+.contatoTexto h2 {
+
+    color: #101d35;
+
+    font-size: 38px;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+
+}
+
+
+.contatoTexto > p:last-child {
+
+    color: #666666;
+
+}
+
+
+.informacoes {
+
+    width: 50%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+
+.informacao {
+
+    background-color: white;
+
+    padding: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    border: 1px solid #e0e0e0;
+
+}
+
+
+.informacao > span {
+
+    color: #c9a227;
+
+    font-size: 25px;
+
+}
+
+
+.informacao h3 {
+
+    color: #101d35;
+
+    font-size: 16px;
+
+}
+
+
+.informacao p {
+
+    color: #666666;
+
+    font-size: 14px;
+
+}
+
+
+footer {
+
+    background-color: #0b1426;
+
+    color: white;
+
+    padding: 40px 80px;
+
+}
+
+
+.footerPrincipal {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+.footerPrincipal h3 {
+
+    font-size: 21px;
+
+}
+
+
+.footerPrincipal p {
+
+    color: #aeb4c0;
+
+    font-size: 14px;
+
+}
+
+
+.footerLinks {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+
+.footerLinks a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+}
+
+
+.footerLinks a:hover {
+
+    color: #c9a227;
+
+}
+
+
+.linha {
+
+    height: 1px;
+
+    background-color: #29344a;
+
+    margin: 30px 0 20px 0;
+
+}
+
+
+.direitos {
+
+    color: #8e96a5;
+
+    font-size: 13px;
+
+}
+
+
+@media (max-width: 800px) {
+
+
+    header {
+
+        flex-direction: column;
+
+        gap: 25px;
+
+        padding: 25px;
+
+    }
+
+
+    nav {
+
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+    .principal {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 70px 25px;
+
+        gap: 50px;
+
+    }
+
+
+    .textoPrincipal {
+
+        width: 100%;
+
+    }
+
+
+    .textoPrincipal h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .textoHero {
+
+        margin: 0 auto 30px auto;
+
+    }
+
+
+    .botoes {
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .circulo {
+
+        width: 220px;
+
+        height: 220px;
+
+    }
+
+
+    .balanca {
+
+        font-size: 90px;
+
+    }
+
+
+    .sobre {
+
+        padding: 70px 25px;
+
+    }
+
+
+    .sobreConteudo {
+
+        flex-direction: column;
+
+        gap: 40px;
+
+    }
+
+
+    .sobreTexto {
+
+        width: 100%;
+
+    }
+
+
+    .numeros {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+    .servicos {
+
+        padding: 70px 25px;
+
+    }
+
+
+    .cards {
+
+        flex-direction: column;
+
+    }
+
+
+    .card {
+
+        width: 100%;
+
+    }
+
+
+    .diferenciais {
+
+        flex-direction: column;
+
+        padding: 70px 25px;
+
+        gap: 40px;
+
+    }
+
+
+    .diferenciaisTexto {
+
+        width: 100%;
+
+    }
+
+
+    .listaDiferenciais {
+
+        width: 100%;
+
+    }
+
+
+    .equipe {
+
+        padding: 70px 25px;
+
+    }
+
+
+    .advogados {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+
+    .advogado {
+
+        width: 100%;
+
+    }
+
+
+    .contato {
+
+        flex-direction: column;
+
+        padding: 70px 25px;
+
+    }
+
+
+    .contatoTexto {
+
+        width: 100%;
+
+        text-align: center;
+
+    }
+
+
+    .informacoes {
+
+        width: 100%;
+
+    }
+
+
+    footer {
+
+        padding: 35px 25px;
+
+    }
+
+
+    .footerPrincipal {
+
+        flex-direction: column;
+
+        gap: 25px;
+
+        text-align: center;
+
+    }
+
+
+    .footerLinks {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+}
